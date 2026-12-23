@@ -17,7 +17,7 @@ export default async function CaseStudiesPage() {
           <p>No case studies published yet.</p>
         ) : (
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {studies.map((study) => <CaseStudyCard key={study.id} study={study} />)}
+            {studies.map((study) => <CaseStudyCard key={study.id} caseStudy={study} />)}
           </div>
         )}
       </section>

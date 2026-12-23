@@ -42,7 +42,7 @@ export default async function ServicePage({ params }: Props) {
         <section className="container-page pb-16">
           <h2 className="mb-8 font-serif text-3xl font-semibold">Related case studies</h2>
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {relatedStudies.map((study) => <CaseStudyCard key={study.id} study={study} />)}
+            {relatedStudies.map((study) => <CaseStudyCard key={study.id} caseStudy={study} />)}
           </div>
         </section>
       )}
