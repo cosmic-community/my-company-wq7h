@@ -1,0 +1,23 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "My Company Concierge",
+    "domain": "my-company-wq7h.cosmic.site"
+  },
+  "agent": {
+    "protocols": [
+      {
+        "type": "conciergeprotocol.org/cap",
+        "endpoint": "https://dapi.cosmicjs.com/cap/v1/ck_8ce24ce948789212fbb13e40f7c82a35",
+        "description": "Answers questions for My Company Concierge"
+      }
+    ]
+  },
+  "extensions": {
+    "conciergeprotocol.org/cap": [
+      {
+        "version": "1"
+      }
+    ]
+  }
+}
