@@ -55,7 +55,7 @@ export default async function HomePage() {
           <div className="container-page">
             <SectionTitle title="Featured case studies" href="/case-studies" label="All case studies" />
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-              {caseStudies.slice(0, 3).map((study) => <CaseStudyCard key={study.id} study={study} />)}
+              {caseStudies.slice(0, 3).map((study) => <CaseStudyCard key={study.id} caseStudy={study} />)}
             </div>
           </div>
         </section>

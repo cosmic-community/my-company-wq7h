@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-6;
+  }
+
+  .btn-primary {
+    @apply rounded-full bg-blue-700 px-6 py-3 font-semibold text-white transition-colors hover:bg-blue-800;
+  }
+}

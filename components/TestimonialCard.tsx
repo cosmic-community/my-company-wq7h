@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { getMetafieldValue } from '@/lib/cosmic'
 import type { Testimonial } from '@/types'
 
-export default function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
+export default function TestimonialCard({ testimonial, hideLink = false }: { testimonial: Testimonial; hideLink?: boolean }) {
   const quote = getMetafieldValue(testimonial.metadata?.quote)
   const name = getMetafieldValue(testimonial.metadata?.client_name) || testimonial.title
   const role = getMetafieldValue(testimonial.metadata?.client_role)
@@ -14,7 +14,7 @@ export default function TestimonialCard({ testimonial }: { testimonial: Testimon
       <figcaption className="mt-auto pt-6">
         <p className="font-semibold text-slate-900">{name}</p>
         {role && <p className="text-sm text-slate-500">{role}</p>}
-        {typeof caseStudy === 'object' && caseStudy?.slug && (
+        {!hideLink && typeof caseStudy === 'object' && caseStudy?.slug && (
           <Link href={`/case-studies/${caseStudy.slug}`} className="mt-3 inline-block text-sm font-medium text-blue-700 hover:underline">
             View case study →
           </Link>
